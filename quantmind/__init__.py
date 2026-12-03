@@ -1,1 +1,0 @@
-"""QuantMind quantitative research package."""
