@@ -1,5 +1,7 @@
 # PulseNSE — NIFTY 500 Intraday Intelligence
 
+> **[Open the live PulseNSE website](https://achalagupta456-ctrl.github.io/Algorithm-for-trading/)**
+
 A browser-based research terminal for intraday scalping signals. It is independent of any personal brokerage account and does not place orders.
 
 ## Current capabilities
